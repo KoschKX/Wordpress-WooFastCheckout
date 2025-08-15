@@ -1,0 +1,66 @@
+/* Main */
+
+	.woofastcheckout #content_wrap{
+		text-align: center;
+	    border: 1px solid #cacaca;
+	    overflow: hidden;
+	    border-radius: 12px;
+	}
+
+	.woofastcheckout .notice{
+			display: none !important;
+	}
+
+	.woofastcheckout #main{
+	    width: 100%;
+	    text-align: center;
+	    height: 50vh;
+	    display: inline-grid;
+	    align-items: end;
+	    align-content: stretch;
+	}
+	.woofastcheckout #main.initialized{
+		visibility: visible;
+	}
+
+	#lc-notice-container {
+	   	display: none !important;
+	}
+
+/* Form */
+
+	.woofastcheckout input[type=text]{
+    	width: 50%;
+	}
+
+/* Messages */
+
+	.woofastcheckout #kosch_message .message{
+		padding: 1em;
+	}
+	.woofastcheckout #kosch_message .message.normal{
+		color: peru;
+		background: bisque;
+	}
+	.woofastcheckout #kosch_message .message.success{
+	    color: darkgreen;
+	    background: lightgreen;
+	}
+	.woofastcheckout #kosch_message .message.error{
+		color: darkred;
+		background: lightcoral;
+	}
+
+/* LOADER */
+
+	.woofastcheckout #loader{
+		margin: auto;
+	}
+
+	.woofastcheckout .loading #controls,
+	.woofastcheckout .loading #kosch_message{
+		display: none;
+	}
+	.woofastcheckout .loading #loader{
+		display: block !important;
+	}

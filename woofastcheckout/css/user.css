@@ -1,0 +1,47 @@
+
+.woocommerce-order .woocommerce-notice--unauthorized{
+	border-color: #c4a30c !important;
+}
+
+.woocommerce-order .woocommerce-notice--on-hold{
+	border-color: #c4a30c !important;
+}
+
+.woocommerce-order .woocommerce-notice--nonexistant{
+	border-color: #999999 !important;
+}
+
+.woocommerce-order .woocommerce-notice--cancelled{
+	border-color: #999999 !important;
+}
+
+.woocommerce-order .woocommerce-notice--failed{
+	border-color: #c40c0c !important;
+}
+
+.woocommerce-order .woocommerce-notice--completed{
+	border-color: #0cc485 !important;
+}
+
+.cart_item.error-not-enough{
+	border: 2px solid var(--porto-primary-color) !important;
+}
+
+body:not(.allow_loading_mask) #loading-mask{
+	display: none !important;
+	pointer-events: none !important;
+}
+
+.not_enough.sku{
+	display: none !important;
+}
+
+.cart_item .product-stock{
+	 /*	display: none !important; */
+}
+.cart_item.not_enough{
+	 /* border: 2px solid var(--porto-primary-color) !important; */
+}
+.cart_item.not_enough .qty{
+		color: red;
+}
